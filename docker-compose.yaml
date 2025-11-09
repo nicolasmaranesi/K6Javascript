@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  k6:
+    image: grafana/k6:latest
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /work
+    volumes:
+      - ./:/work
+    environment:
+      BASE_URL: ${BASE_URL:-https://reqres.in}
