@@ -14,7 +14,7 @@ export const options = {
   scenarios: {
     login_rate: {
       executor: 'constant-arrival-rate',
-      rate: Number(__ENV.RATE || 10), // 10 req/seg
+      rate: Number(__ENV.RATE || 10),
       timeUnit: '1s',
       duration: __ENV.DURATION || '1m',
       preAllocatedVUs: Number(__ENV.VUS || 10),
